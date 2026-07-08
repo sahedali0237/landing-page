@@ -249,7 +249,8 @@ body {
 /* ======footer start===== */
 .content_right {
     text-align: center;
-    padding-bottom: 55px;
+    margin-top: 100px;
+    color: #555;
 }
 
 footer {
